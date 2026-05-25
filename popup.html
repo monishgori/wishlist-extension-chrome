@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Product Saver</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Product Saver</h1>
+        <p id="pageStatus">Open a product page and extract details.</p>
+      </div>
+      <button id="refreshBtn" class="icon-btn" title="Extract from current page" aria-label="Extract from current page">
+        <span aria-hidden="true">↻</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="panel quick-actions">
+        <button id="saveBtn" class="primary" type="button">Save This Product</button>
+      </section>
+
+      <section class="panel saved-panel">
+        <div class="section-title">
+          <strong>Saved Products</strong>
+          <span id="savedCount">0</span>
+        </div>
+        <div id="savedList" class="saved-list"></div>
+        <div class="actions">
+          <button id="exportJsonBtn" type="button">Export JSON</button>
+          <button id="exportCsvBtn" type="button">Export CSV</button>
+          <button id="clearBtn" class="danger" type="button">Clear</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
